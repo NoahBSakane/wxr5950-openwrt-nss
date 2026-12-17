@@ -58,8 +58,8 @@ jobs:
         if: steps.check.outputs.changed == 'true'
         run: |
           set -euo pipefail
-          git -C state-branch config user.name 'github-actions[bot]'
-          git -C state-branch config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C state-branch config user.name 'Noah B. Sakane'
+          git -C state-branch config user.email '100352806+NoahBSakane@users.noreply.github.com'
           git -C state-branch add state.json
           git -C state-branch commit -m 'Record upstream watch state'
           git -C state-branch push origin HEAD:state
